@@ -1,7 +1,7 @@
 import unittest
 from pathlib import Path
 
-name = "ATIQ"
+
 # --- The code ---
 
 def add(a, b):
@@ -9,7 +9,7 @@ def add(a, b):
 
 
 def greeting(name):
-    return f"Helloooo, {name}!"
+    return f"Helloooo,AhmadAtiq!"
 
 
 # --- The tests ---
