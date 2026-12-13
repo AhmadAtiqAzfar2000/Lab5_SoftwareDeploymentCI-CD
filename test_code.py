@@ -9,7 +9,7 @@ def add(a, b):
 
 
 def greeting(name):
-    return f"Hello,{name}!"
+    return f"Hello, {name}!"
 
 
 # --- The tests ---
